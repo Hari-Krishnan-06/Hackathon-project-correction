@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>
+		A feature selection and scoring scheme for dimensionality reduction in a machine learning task
+							| Journal of the Nigerian Society of Physical Sciences
+			</title>
+
+	
+<link rel="icon" href="https://journal.nsps.org.ng/public/journals/1/favicon_en_US.png" />
+<meta name="generator" content="Open Journal Systems 3.5.0.0" />
+<META Name="Description" Content="Journal of the Nigerian Society of Physical Sciences is a peer-reviewed journal published quarterly (February, May, August & November) by the Nigerian Society of Physical Sciences. The Editor in Chief is Babatunde James Falaye.">
+<META Name="Keywords" Content="JNSPS, Journal of the Nigerian Society of Physical Sciences, Nigerian Society of Physical Sciences, NSPS, Babatunde James Falaye">
+
+<link rel="schema.DC" href="https://purl.org/dc/elements/1.1/" />
+<meta name="DC.Creator.PersonalName" content="PHILEMON UTEN EMMOH"/>
+<meta name="DC.Creator.PersonalName" content="christopher  ifeanyi Eke"/>
+<meta name="DC.Creator.PersonalName" content="Timothy Moses"/>
+<meta name="DC.Date.created" scheme="ISO8601" content="2025-02-01"/>
+<meta name="DC.Date.dateSubmitted" scheme="ISO8601" content="2024-07-26"/>
+<meta name="DC.Date.issued" scheme="ISO8601" content="2024-10-22"/>
+<meta name="DC.Date.modified" scheme="ISO8601" content="2024-12-14"/>
+<meta name="DC.Description" xml:lang="en" content="Selection of important features is very vital in machine learning tasks involving high-dimensional dataset with large features. It helps in reducing the dimensionality of a dataset and improving model performance. Most of the feature selection techniques have restriction in the kind of dataset to be used. This study proposed a feature selection technique that is based on statistical lift measure to select important features from a dataset. The proposed technique is a generic approach that can be used in any binary classification dataset. The technique successfully determined the most important feature subset and outperformed the existing techniques. The proposed technique was tested on lungs cancer dataset and happiness classification dataset. The effectiveness of the proposed technique in selecting important features subset was evaluated and compared with other existing techniques, namely Chi-Square, Pearson Correlation and Information Gain. Both the proposed and the existing techniques were evaluated on five machine learning models using four standard evaluation metrics such as accuracy, precision, recall and F1-score. The experimental results of the proposed technique on lung cancer dataset shows that logistic regression, decision tree, adaboost, gradient boost and random forest produced a predictive accuracy of 0.919%, 0.935%, 0.919%, 0.935% and 0.935% respectively, and that of happiness classification dataset produced a predictive accuracy of 0.758%, 0.689%, 0.724%, 0.655% and 0.689% on random forest, k-nearest neighbor, decision tree, gradient boost and cat boost respectively, which outperformed the existing techniques."/>
+<meta name="DC.Format" scheme="IMT" content="application/pdf"/>
+<meta name="DC.Identifier" content="2273"/>
+<meta name="DC.Identifier.pageNumber" content="2273"/>
+<meta name="DC.Identifier.DOI" content="10.46481/jnsps.2025.2273"/>
+<meta name="DC.Identifier.URI" content="https://journal.nsps.org.ng/index.php/jnsps/article/view/2273"/>
+<meta name="DC.Language" scheme="rfc5646" content="en"/>
+<meta name="DC.Rights" content="Copyright (c) 2024 Philemon Uten Emmoh, Christopher Ifeanyi Eke, Timothy Moses"/>
+<meta name="DC.Rights" content="https://creativecommons.org/licenses/by/4.0"/>
+<meta name="DC.Source" content="Journal of the Nigerian Society of Physical Sciences"/>
+<meta name="DC.Source.ISSN" content="2714-4704"/>
+<meta name="DC.Source.URI" content="https://journal.nsps.org.ng/index.php/jnsps/jnsps"/>
+<meta name="DC.Subject" xml:lang="en" content="Algorithm"/>
+<meta name="DC.Subject" xml:lang="en" content="Dataset"/>
+<meta name="DC.Subject" xml:lang="en" content="Dimensionality reduction"/>
+<meta name="DC.Subject" xml:lang="en" content="Feature selection"/>
+<meta name="DC.Title" content="A feature selection and scoring scheme for dimensionality reduction in a machine learning task"/>
+<meta name="DC.Type" content="Text.Serial.Journal"/>
+<meta name="DC.Type.articleType" content="Computer Science"/>
+<meta name="gs_meta_revision" content="1.1"/>
+<meta name="citation_journal_title" content="Journal of the Nigerian Society of Physical Sciences"/>
+<meta name="citation_journal_abbrev" content="J. Nig. Soc. Phys. Sci."/>
+<meta name="citation_issn" content="2714-4704"/> 
+<meta name="citation_author" content="PHILEMON UTEN EMMOH"/>
+<meta name="citation_author_institution" content="Department of Computer Science, Federal University Wukari, P.M.B 1020, 	Katsina-Ala Road, Wukari, Taraba State, Nigeria"/>
+<meta name="citation_author" content="christopher  ifeanyi Eke"/>
+<meta name="citation_author_institution" content="Department of Computer Science, Federal University of Lafia, P.M.B 146, Lafia, Nasarawa State, Nigeria"/>
+<meta name="citation_author" content="Timothy Moses"/>
+<meta name="citation_author_institution" content="Department of Computer Science, Federal University of Lafia, P.M.B 146, Lafia, Nasarawa State, Nigeria"/>
+<meta name="citation_title" content="A feature selection and scoring scheme for dimensionality reduction in a machine learning task"/>
+<meta name="citation_language" content="en"/>
+<meta name="citation_date" content="2025/02/01"/>
+<meta name="citation_firstpage" content="2273"/>
+<meta name="citation_lastpage" content="2273"/>
+<meta name="citation_doi" content="10.46481/jnsps.2025.2273"/>
+<meta name="citation_abstract_html_url" content="https://journal.nsps.org.ng/index.php/jnsps/article/view/2273"/>
+<meta name="citation_abstract" xml:lang="en" content="Selection of important features is very vital in machine learning tasks involving high-dimensional dataset with large features. It helps in reducing the dimensionality of a dataset and improving model performance. Most of the feature selection techniques have restriction in the kind of dataset to be used. This study proposed a feature selection technique that is based on statistical lift measure to select important features from a dataset. The proposed technique is a generic approach that can be used in any binary classification dataset. The technique successfully determined the most important feature subset and outperformed the existing techniques. The proposed technique was tested on lungs cancer dataset and happiness classification dataset. The effectiveness of the proposed technique in selecting important features subset was evaluated and compared with other existing techniques, namely Chi-Square, Pearson Correlation and Information Gain. Both the proposed and the existing techniques were evaluated on five machine learning models using four standard evaluation metrics such as accuracy, precision, recall and F1-score. The experimental results of the proposed technique on lung cancer dataset shows that logistic regression, decision tree, adaboost, gradient boost and random forest produced a predictive accuracy of 0.919%, 0.935%, 0.919%, 0.935% and 0.935% respectively, and that of happiness classification dataset produced a predictive accuracy of 0.758%, 0.689%, 0.724%, 0.655% and 0.689% on random forest, k-nearest neighbor, decision tree, gradient boost and cat boost respectively, which outperformed the existing techniques."/>
+<meta name="citation_keywords" xml:lang="en" content="Algorithm"/>
+<meta name="citation_keywords" xml:lang="en" content="Dataset"/>
+<meta name="citation_keywords" xml:lang="en" content="Dimensionality reduction"/>
+<meta name="citation_keywords" xml:lang="en" content="Feature selection"/>
+<meta name="citation_pdf_url" content="https://journal.nsps.org.ng/index.php/jnsps/article/download/2273/367"/>
+<meta name="citation_reference" content="D. T. Patel, N. Honest, P. Vyas &amp; A. Patel, “Univariate and multivariate filtering techniques for feature selection and their applications in field of machine learning”, in Applying data science and learning analytics throughout a learner’s lifespan, G. Trajkovski, M. Demeter &amp; H. Hayes (Eds.), IGI Global, 2022, pp. 73-93. https://doi.org/10.4018/978-1-7998-9644-9.ch004."/>
+<meta name="citation_reference" content="X. Zhang &amp; J. Gao, “Measuring feature importance of convolutional neural networks”, IEEE Access 8 (2020) 196062. https://doi.org/10.1109/ACCESS.2020.3034625."/>
+<meta name="citation_reference" content="H. Peng, F. Long &amp; C. Ding, “Feature selection based on mutual information criteria of max-dependency, max-relevance &amp; min-redundancy”, IEEE Trans. Pattern Anal. Mach. Intell. 27 (2005) 8. https://doi.org/10.1109/TPAMI.2005.159."/>
+<meta name="citation_reference" content="E. K. Bodur and D. D. Atsa’am, “Filter variable selection algorithm using risk ratios for dimensionality reduction of healthcare data for classification”, Processes 7 (2019) 4. https://doi.org/10.3390/pr7040222."/>
+<meta name="citation_reference" content="M. Cherrington, F. Thabtah, J. Lu &amp; Q. Xu, “Feature selection: filter methods performance challenges”, in 2019 International Conference on Computer and Information Sciences (ICCIS), IEEE, Apr. 2019, pp. 1–4. https://doi.org/10.1109/ICCISci.2019.8716478."/>
+<meta name="citation_reference" content="A. F. R. Araújo, V. O. Antonino &amp; K. L. Ponce-Guevara, “Self-organizing subspace clustering for high-dimensional and multi-view data”, Neural Networks 130 (2020) 6. https://doi.org/10.1016/j.neunet.2020.06.022."/>
+<meta name="citation_reference" content="Y. Li, Y. Chai, H. Yin &amp; B. Chen, “A novel feature learning framework for high-dimensional data classification”, Int. J. Mach. Learn. Cybern. 12 (2021) 2. https://doi.org/10.1007/s13042-020-01188-2."/>
+<meta name="citation_reference" content="N. Meinshausen, “Hierarchical testing of variable importance”, Biometrika 95 (2008) 2. https://doi.org/10.1093/biomet/asn007."/>
+<meta name="citation_reference" content="A. Biancolillo, K. H. Liland, I. Måge, T. Næs &amp; R. Bro, “Variable selection in multi-block regression”, Chemom. Intell. Lab. Syst. 156 (2016) 8. https://doi.org/10.1016/j.chemolab.2016.05.016."/>
+<meta name="citation_reference" content="G. Heinze and D. Dunkler, “Five myths about variable selection”, Transpl. Int. 30 (2017) 1. https://doi.org/10.1111/tri.12895."/>
+<meta name="citation_reference" content="R. B. O’Hara and M. J. Sillanpää, “A review of Bayesian variable selection methods: what, how and which”, Bayesian Anal. 4 (2009) 1. https://doi.org/10.1214/09-BA403."/>
+<meta name="citation_reference" content="N. Pudjihartono, T. Fadason, A. W. Kempa-Liehr &amp; J. M. O’Sullivan, “A review of feature selection methods for machine learning-based disease risk prediction”, Front. Bioinforma. 2 (2022) 6. https://doi.org/10.3389/fbinf.2022.927312."/>
+<meta name="citation_reference" content="T. Mehmood, K. H. Liland, L. Snipen, and S. Sæbø, “A review of variable selection methods in partial least squares regression”, Chemom. Intell. Lab. Syst. 118 (2012) 8. https://doi.org/10.1016/j.chemolab.2012.07.010."/>
+<meta name="citation_reference" content="G. Soledad, ‘Alternative feature selection methods in machine learning”, 2021. [Online]. https://www.kdnuggets.com/2021/12/alternative-feature-selection-methods-machine-learning.html."/>
+<meta name="citation_reference" content="S. B. Pooja &amp; R. S. Balan, “Point biserial correlated feature selection of weather data”, Int. J. Eng. Adv. Technol. 8 (2019) 6. https://doi.org/10.35940/ijeat.F7891.088619."/>
+<meta name="citation_reference" content="C. I. Eke, A. A. Norman &amp; L. Shuib, “Multi-feature fusion framework for sarcasm identification on twitter data: A machine learning based approach”, PLoS One, 16 (2021) 6. https://doi.org/10.1371/journal.pone.0252918."/>
+<meta name="citation_reference" content="D. D. Atsa’am, “Feature selection algorithm using relative odds for data mining classification”, in Big data analytics for sustainable computing, A. Haldorai &amp; A. Ramu (Eds.), IGI Global, 2020, pp. 81–106.https://doi.org/10.4018/978-1-5225-9750-6.ch005."/>
+<meta name="citation_reference" content="S. DeySarakar &amp; S. Goswami, “Empirical study on filter based feature selection methods for text classification”, Int. J. Comput. Appl. 81 (2013) 6. https://doi.org/10.5120/14018-2173."/>
+<meta name="citation_reference" content="K. Pavya &amp; D. B. Srinivasan, “Feature selection techniques in data mining: a study”, Int. J. Sci. Dev. Res. 2 (2017) 6. www.ijsdr.org."/>
+<meta name="citation_reference" content="S. K. Gajawada, “Chi-square test for feature selection in machine learning”, 2019. [Online]. https://towardsdatascience.com/chi-square-test-for-feature-selection-in-machine-learning-206b1f0b8223."/>
+<meta name="citation_reference" content="G. Chandrashekar &amp; F. Sahin, “A survey on feature selection methods”, Comput. Electr. Eng. 40 (2014) 16. https://doi.org/10.1016/j.compeleceng.2013.11.024."/>
+<meta name="citation_reference" content="S. Solorio-Fernández, J. F. Mart??nez-Trinidad &amp; J. A. Carrasco-Ochoa, “A supervised filter feature selection method for mixed data based on spectral feature selection and Information-theory redundancy analysis”, Pattern Recognit. Lett. 138 (2020) 321. https://doi.org/10.1016/j.patrec.2020.07.039."/>
+<meta name="citation_reference" content="G. Singer, R. Anuar &amp; I. Ben-Gal, “A weighted information-gain measure for ordinal classification trees”, Expert Syst. Appl. 152 (2020) 11337. https://doi.org/10.1016/j.eswa.2020.113375."/>
+<meta name="citation_reference" content="Nurhayati, A. E. Putra, L. K. Wardhani &amp; Busman, “Chi-square feature selection effect on naive bayes classifier algorithm performance for sentiment analysis document”, in 2019 7th International Conference on Cyber and IT Service Management (CITSM), IEEE, Nov. 2019, pp. 1–7. https://doi.org/10.1109/CITSM47753.2019.8965332."/>
+<meta name="citation_reference" content="L. Sun, T. Wang, W. Ding, J. Xu &amp; Y. Lin, “Feature selection using Fisher score and multilabel neighbor-hood rough sets for multilabel classification”, Inf. Sci. (Ny). 578 (2021) 887. https://doi.org/10.1016/j.ins.2021.08.032."/>
+<meta name="citation_reference" content="S. Xie, Y. Zhang, D. Lv, X. Chen, J. Lu &amp; J. Liu, “A new improved maximal relevance and minimal redundancy method based on feature subset”, J. Supercomput. 79 (2023) 3. https://doi.org/10.1007/s11227-022-04763-2."/>
+<meta name="citation_reference" content="F. Thabtah, F. Kamalov, S. Hammoud &amp; S. R. Shahamiri, “Least Loss: A simplified filter method for feature selection”, Inf. Sci. (Ny). 534 (2020) 9. https://doi.org/10.1016/j.ins.2020.05.017."/>
+<meta name="citation_reference" content="C. I. Eke, A. A. Norman &amp; L. Shuib, “Multi-feature fusion framework for sarcasm identification on twitter data: A machine learning based approach”, PLoS ONE 16 (2021) e0252918. https://doi.org/10.1371/journal.pone.0252918."/>
+<meta name="citation_reference" content="P. Chen, F. Li &amp; C. Wu, “Research on intrusion detection method based on Pearson correlation coefficient feature selection algorithm”, J. Phys. Conf. Ser. 1757 (2021) 012054. https://doi.org/10.1088/1742-6596/1757/1/012054."/>
+<meta name="citation_reference" content="F. Thabtah, F. Kamalov, S. Hammoud &amp; S. R. Shahamiri, “Least loss: A simplified filter method for feature selection”, Inf. Sci. (Ny). 534 (2020) 9. https://doi.org/10.1016/j.ins.2020.05.017."/>
+<meta name="citation_reference" content="K. Vu, R. A. Clark, C. Bellinger, “The index lift in data mining has a close relationship with the association measure relative risk in epidemiological studies”, BMC Med. Inform. Decis. Mak. 19 (2019) 112. https://doi.org/10.1186/s12911-019-0838-4."/>
+<meta name="citation_reference" content="C. Iwendi, S. Khan, J. H. Anajemba, M. Mittal, M. Alenezi &amp; M. Alazab, “The use of ensemble models for multiple class and binary class classification for improving intrusion detection systems”, Sensors 20 (2020) 9. https://doi.org/10.3390/s20092559."/>
+<meta name="citation_reference" content="C. I. Eke, A. A. Norman, Liyana Shuib &amp; H. F. Nweke, “Sarcasm identification in textual data: systematic review, research challenges and open directions”, Artif. Intell. Rev., 53 (2020) 6. https://doi.org/10.1007/s10462-019-09791-8."/>
+<meta name="citation_reference" content="A. Alhazmi, R. Mahmud, N. Idris, M. E. Mohamed Abo &amp; C. I. Eke, “Code-mixing unveiled: Enhancing the hate speech detection in Arabic dialect tweets using machine learning models”, PLoS One 19 (2024) 7. https://doi.org/10.1371/journal.pone.0305657."/>
+<meta name="citation_reference" content="Dewi Widyawati and Amaliah Faradibah, “Comparison Analysis of Classification Model Performance in Lung Cancer Prediction Using Decision Tree, Naive Bayes &amp; Support Vector Machine”, Indones. J. Data Sci. 4 (2023) 2. https://doi.org/10.56705/ijodas.v4i2.76."/>
+<meta name="citation_reference" content="D. Li, G. Li, S. Li &amp; A. Bang, “Classification prediction of lung cancer based on machine learning method”, Int. J. Healthc. Inf. Syst. Informatics 19 (2023) 1. https://doi.org/10.4018/IJHISI.333631."/>
+<meta name="citation_reference" content="R. Patil, C. G. Sinchana, P. Tejashwini, K. N. Tejaswini &amp; V. V. Ganiga, “Lung cancer prediction system using logistic regression approach”, International Research Journal of Modernization in Engineering Technology and Science 2 (2020) 656. https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=https://www.irjmets.com/uploadedfiles/paper/volume2/issue_12._december_2020/5379/1628083215.pdf."/>
+	<link rel="stylesheet" href="https://journal.nsps.org.ng/index.php/jnsps/$$$call$$$/page/page/css?name=stylesheet" type="text/css" /><link rel="stylesheet" href="https://journal.nsps.org.ng/lib/pkp/styles/fontawesome/fontawesome.css?v=3.5.0.0" type="text/css" /><link rel="stylesheet" href="https://journal.nsps.org.ng/plugins/themes/default/js/lib/swiper/swiper-bundle.min.css?v=3.5.0.0" type="text/css" /><link rel="stylesheet" href="https://journal.nsps.org.ng/index.php/jnsps/$$$call$$$/page/page/css?name=classic-red-index" type="text/css" /><link rel="stylesheet" href="https://journal.nsps.org.ng/plugins/themes/graxynet/styles/stylesheet.css?v=3.5.0.0" type="text/css" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css?v=3.5.0.0" type="text/css" /><link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css?v=3.5.0.0" type="text/css" /><link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" type="text/css" /><link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css?v=3.5.0.0" type="text/css" /><link rel="stylesheet" href="https://journal.nsps.org.ng/public/journals/1/styleSheet.css?d=2021-12-04+04%3A25%3A55" type="text/css" /><link rel="stylesheet" href="https://journal.nsps.org.ng/plugins/generic/citationStyleLanguage/css/citationStyleLanguagePlugin.css?v=3.5.0.0" type="text/css" />
+</head>
+<body class="pkp_page_article pkp_op_view has_site_logo" dir="ltr">
+
+	<div class="pkp_structure_page">
+
+				<header class="pkp_structure_head" id="headerNavigationContainer" role="banner">
+						 <nav class="cmp_skip_to_content" aria-label="Jump to content links">
+	<a href="#pkp_content_main">Skip to main content</a>
+	<a href="#siteNav">Skip to main navigation menu</a>
+		<a href="#pkp_content_footer">Skip to site footer</a>
+</nav>
+
+			<div class="pkp_head_wrapper">
+
+				<div class="pkp_site_name_wrapper">
+					<button class="pkp_site_nav_toggle">
+						<span>Open Menu</span>
+					</button>
+										<div class="pkp_site_name">
+																<a href="						https://journal.nsps.org.ng/index.php/jnsps/index
+					" class="is_img">
+							<img src="https://journal.nsps.org.ng/public/journals/1/pageHeaderLogoImage_en_US.png" width="365" height="65" alt="JNSPS" />
+						</a>
+										</div>
+				</div>
+
+				
+				<nav class="pkp_site_nav_menu" aria-label="Site Navigation">
+					<a id="siteNav"></a>
+					<div class="pkp_navigation_primary_row">
+						<div class="pkp_navigation_primary_wrapper">
+																				<ul id="navigationPrimary" class="pkp_navigation_primary pkp_nav_list">
+								<li class="">
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/">
+					Home Page
+				</a>
+							</li>
+								<li class="">
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/Publication">
+					Publications
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/issue/current">
+										Current
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/issue/archive">
+										Archives
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/special-issue/guildelines">
+										Guidelines for Special Issue Proposals in JNSPS
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/special-issues/all-issues">
+										All Special Issues
+									</a>
+								</li>
+																		</ul>
+							</li>
+								<li class="">
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/journal-policies">
+					Journal Policies
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/Peer-Review-Process">
+										Peer Review Process
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/publication-ethics">
+										Publication Ethics
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/journal-policies">
+										Editorial Policies
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/open-access-statement">
+										Open Access Statement
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/license-agreement-and-author-copyright">
+										License agreement and author copyright
+									</a>
+								</li>
+																		</ul>
+							</li>
+								<li class="">
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/about">
+					About
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about">
+										About the Journal
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/EditorialBoard">
+										Editorial Masthead
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/contact">
+										Contact
+									</a>
+								</li>
+																												<li class="">
+									<a href="http://nsps.org.ng/">
+										Publisher Page
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/indexing-abstracting">
+										Indexing/Abstracting
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/privacy">
+										Privacy Statement
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/apc">
+										Article Publication Charge
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/FAQ">
+										Frequently Asked Questions (FAQ)
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/announcement">
+										Announcements
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/archiving-policy">
+										Archiving Policy
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/about/guidelines-for-authors">
+										Guidelines for Authors
+									</a>
+								</li>
+																		</ul>
+							</li>
+			</ul>
+
+				
+
+																						<div class="pkp_navigation_search_wrapper">
+									<a href="https://journal.nsps.org.ng/index.php/jnsps/search" class="pkp_search pkp_search_desktop">
+										<span class="fa fa-search" aria-hidden="true"></span>
+										Search
+									</a>
+								</div>
+													</div>
+					</div>
+					<div class="pkp_navigation_user_wrapper" id="navigationUserWrapper">
+							<ul id="navigationUser" class="pkp_navigation_user pkp_nav_list">
+								<li class="profile">
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/user/register">
+					Register
+				</a>
+							</li>
+								<li class="profile">
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/login">
+					Login
+				</a>
+							</li>
+										</ul>
+
+					</div>
+				</nav>
+			</div><!-- .pkp_head_wrapper -->
+		</header><!-- .pkp_structure_head -->
+
+						<div class="pkp_structure_content has_sidebar">
+			<div class="pkp_structure_main" role="main">
+				<a id="pkp_content_main"></a>
+
+<div class="page page_article">
+			<nav class="cmp_breadcrumbs" role="navigation" aria-label="You are here:">
+	<ol>
+		<li>
+			<a href="https://journal.nsps.org.ng/index.php/jnsps/index">
+				Home
+			</a>
+			<span class="separator">/</span>
+		</li>
+		<li>
+			<a href="https://journal.nsps.org.ng/index.php/jnsps/issue/archive">
+				Archives
+			</a>
+			<span class="separator">/</span>
+		</li>
+					<li>
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/issue/view/25">
+					Volume 7, Issue 1, February 2025
+				</a>
+				<span class="separator">/</span>
+			</li>
+				<li class="current" aria-current="page">
+			<span aria-current="page">
+									Computer Science
+							</span>
+		</li>
+	</ol>
+</nav>
+	
+		<article class="obj_article_details">
+
+		
+	<h1 class="page_title">
+		A feature selection and scoring scheme for dimensionality reduction in a machine learning task
+	</h1>
+
+	
+																<div class="row">
+
+		<div class="main_entry">
+
+							<section class="item authors">
+					<h2 class="pkp_screen_reader">Authors</h2>
+					<ul class="authors">
+											<li>
+							<span class="name">
+							<i class="fa fa-user"></i>	Philemon Uten Emmoh
+							</span>
+							
+							                                                            <div class="email">
+                                <i class="far fa-envelope"></i> <a href="/cdn-cgi/l/email-protection#58283031343d353736183e2d2f2d33392a31763d3c2d76363f"><span class="__cf_email__" data-cfemail="53233b3a3f363e3c3d13352624263832213a7d3637267d3d34">[email&#160;protected]</span></a>
+                                </div>
+                            							
+	
+																								<div class="article-details-author-affiliation">
+										Department of Computer Science, Federal University Wukari, P.M.B 1020, 	Katsina-Ala Road, Wukari, Taraba State, Nigeria
+																			</div>
+																												</li>
+											<li>
+							<span class="name">
+							<i class="fa fa-user"></i>	Christopher Ifeanyi Eke
+							</span>
+							
+							                            							
+	
+																								<div class="article-details-author-affiliation">
+										Department of Computer Science, Federal University of Lafia, P.M.B 146, Lafia, Nasarawa State, Nigeria
+																			</div>
+																												</li>
+											<li>
+							<span class="name">
+							<i class="fa fa-user"></i>	Timothy Moses
+							</span>
+							
+							                            							
+	
+																								<div class="article-details-author-affiliation">
+										Department of Computer Science, Federal University of Lafia, P.M.B 146, Lafia, Nasarawa State, Nigeria
+																			</div>
+																												</li>
+										</ul>
+				</section>
+			
+									<section class="item keywords">
+				<h2 class="label">
+										Keywords: 
+				</h2>
+				<span class="value">
+											Algorithm, 											Dataset, 											Dimensionality reduction, 											Feature selection									</span>
+			</section>
+			
+										<section class="item abstract">
+					<h2 class="label">Abstract</h2>
+					<p>Selection of important features is very vital in machine learning tasks involving high-dimensional dataset with large features. It helps in reducing the dimensionality of a dataset and improving model performance. Most of the feature selection techniques have restriction in the kind of dataset to be used. This study proposed a feature selection technique that is based on statistical lift measure to select important features from a dataset. The proposed technique is a generic approach that can be used in any binary classification dataset. The technique successfully determined the most important feature subset and outperformed the existing techniques. The proposed technique was tested on lungs cancer dataset and happiness classification dataset. The effectiveness of the proposed technique in selecting important features subset was evaluated and compared with other existing techniques, namely Chi-Square, Pearson Correlation and Information Gain. Both the proposed and the existing techniques were evaluated on five machine learning models using four standard evaluation metrics such as accuracy, precision, recall and F1-score. The experimental results of the proposed technique on lung cancer dataset shows that logistic regression, decision tree, adaboost, gradient boost and random forest produced a predictive accuracy of 0.919%, 0.935%, 0.919%, 0.935% and 0.935% respectively, and that of happiness classification dataset produced a predictive accuracy of 0.758%, 0.689%, 0.724%, 0.655% and 0.689% on random forest, k-nearest neighbor, decision tree, gradient boost and cat boost respectively, which outperformed the existing techniques.</p>
+				</section>
+			
+			
+
+																																	                <div class="item published">
+					<div class="label"> Dimensions 
+					</div>
+				    	<div class="value">
+					        <span class="__dimensions_badge_embed__" data-doi="" data-legend="always" data-style="large_rectangle"></span><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+						    </span>
+				        </div>
+				</div>
+
+									
+            <!--Accordion wrapper-->
+            <div class="accordion md-accordion" id="accordionEx" role="tablist" aria-multiselectable="true">
+
+                <!-- Accordion card -->
+                <section class="item references">
+
+                    <!-- Card header -->
+                    <div class="card-heading" role="tab" id="headingOne1">
+                        <a data-toggle="collapse" data-parent="#accordionEx" href="#collapseOne1" aria-expanded="true" aria-controls="collapseOne1">
+                            <h2 class="label">
+                                REFERENCES <i class="fa fa-angle-down rotate-icon"></i>
+                            </h2>
+                        </a>
+                    </div>
+
+                    <!-- Card body -->
+                    <div id="collapseOne1" class="collapse hide" role="tabpanel" aria-labelledby="headingOne1" data-parent="#accordionEx">
+                        <div class="value">
+						    							    								    <p>D. T. Patel, N. Honest, P. Vyas &amp; A. Patel, “Univariate and multivariate filtering techniques for feature selection and their applications in field of machine learning”, in Applying data science and learning analytics throughout a learner’s lifespan, G. Trajkovski, M. Demeter &amp; H. Hayes (Eds.), IGI Global, 2022, pp. 73-93. <a href="https://doi.org/10.4018/978-1-7998-9644-9.ch004">https://doi.org/10.4018/978-1-7998-9644-9.ch004</a>. </p>
+							    								    <p>X. Zhang &amp; J. Gao, “Measuring feature importance of convolutional neural networks”, IEEE Access 8 (2020) 196062. <a href="https://doi.org/10.1109/ACCESS.2020.3034625">https://doi.org/10.1109/ACCESS.2020.3034625</a>. </p>
+							    								    <p>H. Peng, F. Long &amp; C. Ding, “Feature selection based on mutual information criteria of max-dependency, max-relevance &amp; min-redundancy”, IEEE Trans. Pattern Anal. Mach. Intell. 27 (2005) 8. <a href="https://doi.org/10.1109/TPAMI.2005.159">https://doi.org/10.1109/TPAMI.2005.159</a>. </p>
+							    								    <p>E. K. Bodur and D. D. Atsa’am, “Filter variable selection algorithm using risk ratios for dimensionality reduction of healthcare data for classification”, Processes 7 (2019) 4. <a href="https://doi.org/10.3390/pr7040222">https://doi.org/10.3390/pr7040222</a>. </p>
+							    								    <p>M. Cherrington, F. Thabtah, J. Lu &amp; Q. Xu, “Feature selection: filter methods performance challenges”, in 2019 International Conference on Computer and Information Sciences (ICCIS), IEEE, Apr. 2019, pp. 1–4. <a href="https://doi.org/10.1109/ICCISci.2019.8716478">https://doi.org/10.1109/ICCISci.2019.8716478</a>. </p>
+							    								    <p>A. F. R. Araújo, V. O. Antonino &amp; K. L. Ponce-Guevara, “Self-organizing subspace clustering for high-dimensional and multi-view data”, Neural Networks 130 (2020) 6. <a href="https://doi.org/10.1016/j.neunet.2020.06.022">https://doi.org/10.1016/j.neunet.2020.06.022</a>. </p>
+							    								    <p>Y. Li, Y. Chai, H. Yin &amp; B. Chen, “A novel feature learning framework for high-dimensional data classification”, Int. J. Mach. Learn. Cybern. 12 (2021) 2. <a href="https://doi.org/10.1007/s13042-020-01188-2">https://doi.org/10.1007/s13042-020-01188-2</a>. </p>
+							    								    <p>N. Meinshausen, “Hierarchical testing of variable importance”, Biometrika 95 (2008) 2. <a href="https://doi.org/10.1093/biomet/asn007">https://doi.org/10.1093/biomet/asn007</a>. </p>
+							    								    <p>A. Biancolillo, K. H. Liland, I. Måge, T. Næs &amp; R. Bro, “Variable selection in multi-block regression”, Chemom. Intell. Lab. Syst. 156 (2016) 8. <a href="https://doi.org/10.1016/j.chemolab.2016.05.016">https://doi.org/10.1016/j.chemolab.2016.05.016</a>. </p>
+							    								    <p>G. Heinze and D. Dunkler, “Five myths about variable selection”, Transpl. Int. 30 (2017) 1. <a href="https://doi.org/10.1111/tri.12895">https://doi.org/10.1111/tri.12895</a>. </p>
+							    								    <p>R. B. O’Hara and M. J. Sillanpää, “A review of Bayesian variable selection methods: what, how and which”, Bayesian Anal. 4 (2009) 1. <a href="https://doi.org/10.1214/09-BA403">https://doi.org/10.1214/09-BA403</a>. </p>
+							    								    <p>N. Pudjihartono, T. Fadason, A. W. Kempa-Liehr &amp; J. M. O’Sullivan, “A review of feature selection methods for machine learning-based disease risk prediction”, Front. Bioinforma. 2 (2022) 6. <a href="https://doi.org/10.3389/fbinf.2022.927312">https://doi.org/10.3389/fbinf.2022.927312</a>. </p>
+							    								    <p>T. Mehmood, K. H. Liland, L. Snipen, and S. Sæbø, “A review of variable selection methods in partial least squares regression”, Chemom. Intell. Lab. Syst. 118 (2012) 8. <a href="https://doi.org/10.1016/j.chemolab.2012.07.010">https://doi.org/10.1016/j.chemolab.2012.07.010</a>. </p>
+							    								    <p>G. Soledad, ‘Alternative feature selection methods in machine learning”, 2021. [Online]. <a href="https://www.kdnuggets.com/2021/12/alternative-feature-selection-methods-machine-learning.html">https://www.kdnuggets.com/2021/12/alternative-feature-selection-methods-machine-learning.html</a>. </p>
+							    								    <p>S. B. Pooja &amp; R. S. Balan, “Point biserial correlated feature selection of weather data”, Int. J. Eng. Adv. Technol. 8 (2019) 6. <a href="https://doi.org/10.35940/ijeat.F7891.088619">https://doi.org/10.35940/ijeat.F7891.088619</a>. </p>
+							    								    <p>C. I. Eke, A. A. Norman &amp; L. Shuib, “Multi-feature fusion framework for sarcasm identification on twitter data: A machine learning based approach”, PLoS One, 16 (2021) 6. <a href="https://doi.org/10.1371/journal.pone.0252918">https://doi.org/10.1371/journal.pone.0252918</a>. </p>
+							    								    <p>D. D. Atsa’am, “Feature selection algorithm using relative odds for data mining classification”, in Big data analytics for sustainable computing, A. Haldorai &amp; A. Ramu (Eds.), IGI Global, 2020, pp. 81–106.<a href="https://doi.org/10.4018/978-1-5225-9750-6.ch005">https://doi.org/10.4018/978-1-5225-9750-6.ch005</a>. </p>
+							    								    <p>S. DeySarakar &amp; S. Goswami, “Empirical study on filter based feature selection methods for text classification”, Int. J. Comput. Appl. 81 (2013) 6. <a href="https://doi.org/10.5120/14018-2173">https://doi.org/10.5120/14018-2173</a>. </p>
+							    								    <p>K. Pavya &amp; D. B. Srinivasan, “Feature selection techniques in data mining: a study”, Int. J. Sci. Dev. Res. 2 (2017) 6. www.ijsdr.org. </p>
+							    								    <p>S. K. Gajawada, “Chi-square test for feature selection in machine learning”, 2019. [Online]. <a href="https://towardsdatascience.com/chi-square-test-for-feature-selection-in-machine-learning-206b1f0b8223">https://towardsdatascience.com/chi-square-test-for-feature-selection-in-machine-learning-206b1f0b8223</a>. </p>
+							    								    <p>G. Chandrashekar &amp; F. Sahin, “A survey on feature selection methods”, Comput. Electr. Eng. 40 (2014) 16. <a href="https://doi.org/10.1016/j.compeleceng.2013.11.024">https://doi.org/10.1016/j.compeleceng.2013.11.024</a>. </p>
+							    								    <p>S. Solorio-Fernández, J. F. Mart??nez-Trinidad &amp; J. A. Carrasco-Ochoa, “A supervised filter feature selection method for mixed data based on spectral feature selection and Information-theory redundancy analysis”, Pattern Recognit. Lett. 138 (2020) 321. <a href="https://doi.org/10.1016/j.patrec.2020.07.039">https://doi.org/10.1016/j.patrec.2020.07.039</a>. </p>
+							    								    <p>G. Singer, R. Anuar &amp; I. Ben-Gal, “A weighted information-gain measure for ordinal classification trees”, Expert Syst. Appl. 152 (2020) 11337. <a href="https://doi.org/10.1016/j.eswa.2020.113375">https://doi.org/10.1016/j.eswa.2020.113375</a>. </p>
+							    								    <p>Nurhayati, A. E. Putra, L. K. Wardhani &amp; Busman, “Chi-square feature selection effect on naive bayes classifier algorithm performance for sentiment analysis document”, in 2019 7th International Conference on Cyber and IT Service Management (CITSM), IEEE, Nov. 2019, pp. 1–7. <a href="https://doi.org/10.1109/CITSM47753.2019.8965332">https://doi.org/10.1109/CITSM47753.2019.8965332</a>. </p>
+							    								    <p>L. Sun, T. Wang, W. Ding, J. Xu &amp; Y. Lin, “Feature selection using Fisher score and multilabel neighbor-hood rough sets for multilabel classification”, Inf. Sci. (Ny). 578 (2021) 887. <a href="https://doi.org/10.1016/j.ins.2021.08.032">https://doi.org/10.1016/j.ins.2021.08.032</a>. </p>
+							    								    <p>S. Xie, Y. Zhang, D. Lv, X. Chen, J. Lu &amp; J. Liu, “A new improved maximal relevance and minimal redundancy method based on feature subset”, J. Supercomput. 79 (2023) 3. <a href="https://doi.org/10.1007/s11227-022-04763-2">https://doi.org/10.1007/s11227-022-04763-2</a>. </p>
+							    								    <p>F. Thabtah, F. Kamalov, S. Hammoud &amp; S. R. Shahamiri, “Least Loss: A simplified filter method for feature selection”, Inf. Sci. (Ny). 534 (2020) 9. <a href="https://doi.org/10.1016/j.ins.2020.05.017">https://doi.org/10.1016/j.ins.2020.05.017</a>. </p>
+							    								    <p>C. I. Eke, A. A. Norman &amp; L. Shuib, “Multi-feature fusion framework for sarcasm identification on twitter data: A machine learning based approach”, PLoS ONE 16 (2021) e0252918. <a href="https://doi.org/10.1371/journal.pone.0252918">https://doi.org/10.1371/journal.pone.0252918</a>. </p>
+							    								    <p>P. Chen, F. Li &amp; C. Wu, “Research on intrusion detection method based on Pearson correlation coefficient feature selection algorithm”, J. Phys. Conf. Ser. 1757 (2021) 012054. <a href="https://doi.org/10.1088/1742-6596/1757/1/012054">https://doi.org/10.1088/1742-6596/1757/1/012054</a>. </p>
+							    								    <p>F. Thabtah, F. Kamalov, S. Hammoud &amp; S. R. Shahamiri, “Least loss: A simplified filter method for feature selection”, Inf. Sci. (Ny). 534 (2020) 9. <a href="https://doi.org/10.1016/j.ins.2020.05.017">https://doi.org/10.1016/j.ins.2020.05.017</a>. </p>
+							    								    <p>K. Vu, R. A. Clark, C. Bellinger, “The index lift in data mining has a close relationship with the association measure relative risk in epidemiological studies”, BMC Med. Inform. Decis. Mak. 19 (2019) 112. <a href="https://doi.org/10.1186/s12911-019-0838-4">https://doi.org/10.1186/s12911-019-0838-4</a>. </p>
+							    								    <p>C. Iwendi, S. Khan, J. H. Anajemba, M. Mittal, M. Alenezi &amp; M. Alazab, “The use of ensemble models for multiple class and binary class classification for improving intrusion detection systems”, Sensors 20 (2020) 9. <a href="https://doi.org/10.3390/s20092559">https://doi.org/10.3390/s20092559</a>. </p>
+							    								    <p>C. I. Eke, A. A. Norman, Liyana Shuib &amp; H. F. Nweke, “Sarcasm identification in textual data: systematic review, research challenges and open directions”, Artif. Intell. Rev., 53 (2020) 6. <a href="https://doi.org/10.1007/s10462-019-09791-8">https://doi.org/10.1007/s10462-019-09791-8</a>. </p>
+							    								    <p>A. Alhazmi, R. Mahmud, N. Idris, M. E. Mohamed Abo &amp; C. I. Eke, “Code-mixing unveiled: Enhancing the hate speech detection in Arabic dialect tweets using machine learning models”, PLoS One 19 (2024) 7. <a href="https://doi.org/10.1371/journal.pone.0305657">https://doi.org/10.1371/journal.pone.0305657</a>. </p>
+							    								    <p>Dewi Widyawati and Amaliah Faradibah, “Comparison Analysis of Classification Model Performance in Lung Cancer Prediction Using Decision Tree, Naive Bayes &amp; Support Vector Machine”, Indones. J. Data Sci. 4 (2023) 2. <a href="https://doi.org/10.56705/ijodas.v4i2.76">https://doi.org/10.56705/ijodas.v4i2.76</a>. </p>
+							    								    <p>D. Li, G. Li, S. Li &amp; A. Bang, “Classification prediction of lung cancer based on machine learning method”, Int. J. Healthc. Inf. Syst. Informatics 19 (2023) 1. <a href="https://doi.org/10.4018/IJHISI.333631">https://doi.org/10.4018/IJHISI.333631</a>. </p>
+							    								    <p>R. Patil, C. G. Sinchana, P. Tejashwini, K. N. Tejaswini &amp; V. V. Ganiga, “Lung cancer prediction system using logistic regression approach”, International Research Journal of Modernization in Engineering Technology and Science 2 (2020) 656. <a href="https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=https://www.irjmets.com/uploadedfiles/paper/volume2/issue_12._december_2020/5379/1628083215.pdf">https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=https://www.irjmets.com/uploadedfiles/paper/volume2/issue_12._december_2020/5379/1628083215.pdf</a>. </p>
+							    						    					    </div>
+				</section>
+				        </div>	
+	        
+		</div><!-- .main_entry -->
+
+		<div class="entry_details">
+
+										<div class="item cover_image">
+					<div class="sub_item">
+																				<img
+								src="https://journal.nsps.org.ng/public/journals/1/submission_2273_2220_coverImage_en.png"
+								alt=""
+							>
+											</div>
+				</div>
+			
+										<div class="item galleys">
+					<ul class="value galleys_links">
+													<li>
+								
+	
+													
+
+<a class="obj_galley_link pdf" href="https://journal.nsps.org.ng/index.php/jnsps/article/view/2273/367">
+		
+	PDF
+
+	</a>
+							</li>
+											</ul>
+				</div>
+						
+						<div class="item published">
+				<section class="sub_item">
+					<h2 class="label">
+						Published
+					</h2>
+					<div class="value">
+																			<span>2025-02-01</span>
+																	</div>
+				</section>
+							</div>
+			
+										<div class="item citation">
+					<section class="sub_item citation_display">
+						<h2 class="label">
+							How to Cite
+						</h2>
+						<div class="value">
+							<div id="citationOutput" role="region" aria-live="polite">
+								<div class="csl-bib-body">
+  <div class="csl-entry">A feature selection and scoring scheme for dimensionality reduction in a machine learning task. (2025). <i>Journal of the Nigerian Society of Physical Sciences</i>, <i>7</i>(1), 2273. <a href="https://doi.org/10.46481/jnsps.2025.2273">https://doi.org/10.46481/jnsps.2025.2273</a></div>
+</div>
+							</div>
+							<div class="citation_formats">
+								<button class="cmp_button citation_formats_button" aria-controls="cslCitationFormats" aria-expanded="false" data-csl-dropdown="true">
+									More Citation Formats
+								</button>
+								<div id="cslCitationFormats" class="citation_formats_list" aria-hidden="true">
+									<ul class="citation_formats_styles">
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/acm-sig-proceedings?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/acm-sig-proceedings?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													ACM
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/acs-nano?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/acs-nano?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													ACS
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/apa?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/apa?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													APA
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/associacao-brasileira-de-normas-tecnicas?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/associacao-brasileira-de-normas-tecnicas?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													ABNT
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/chicago-author-date?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/chicago-author-date?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													Chicago
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/harvard-cite-them-right?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/harvard-cite-them-right?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													Harvard
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/ieee?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/ieee?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													IEEE
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/modern-language-association?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/modern-language-association?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													MLA
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/turabian-fullnote-bibliography?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/turabian-fullnote-bibliography?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													Turabian
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/vancouver?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/vancouver?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													Vancouver
+												</a>
+											</li>
+																					<li>
+												<a
+													aria-controls="citationOutput"
+													href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/ama?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+													data-load-citation
+													data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/ama?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+												>
+													AMA
+												</a>
+											</li>
+																			</ul>
+																			<div class="label">
+											Download Citation
+										</div>
+										<ul class="citation_formats_styles">
+																							<li>
+													<a href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/download/ris?submissionId=2273&amp;publicationId=2220&amp;issueId=25">
+														<span class="fa fa-download"></span>
+														Endnote/Zotero/Mendeley (RIS)
+													</a>
+												</li>
+																							<li>
+													<a href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/download/bibtex?submissionId=2273&amp;publicationId=2220&amp;issueId=25">
+														<span class="fa fa-download"></span>
+														BibTeX
+													</a>
+												</li>
+																					</ul>
+																	</div>
+							</div>
+						</div>
+					</section>
+				</div>
+			
+										<div class="item issue">
+
+											<section class="sub_item">
+							<h2 class="label">
+								Issue
+							</h2>
+							<div class="value">
+								<a class="title" href="https://journal.nsps.org.ng/index.php/jnsps/issue/view/25">
+									Volume 7, Issue 1, February 2025
+								</a>
+							</div>
+						</section>
+					
+											<section class="sub_item">
+							<h2 class="label">
+								Section
+							</h2>
+							<div class="value">
+								Computer Science
+							</div>
+						</section>
+									</div>
+			
+																					
+						<div class="item copyright">
+					<div class="label"> Copyright & Licensing 
+					</div>
+				    
+							<div class="value">
+																										<p>Copyright (c) 2024 Philemon Uten Emmoh, Christopher Ifeanyi Eke, Timothy Moses</p>
+														<a rel="license" href="https://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" src="//i.creativecommons.org/l/by/4.0/88x31.png" /></a><p>This work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.</p>
+																
+				</div>
+						</div>	
+
+				<div class="item citation">
+		<section class="sub_item citation_display">
+			<h2 class="label">
+				How to Cite
+			</h2>
+			<div class="value">
+				<div id="citationOutput" role="region" aria-live="polite">
+					<div class="csl-bib-body">
+  <div class="csl-entry">A feature selection and scoring scheme for dimensionality reduction in a machine learning task. (2025). <i>Journal of the Nigerian Society of Physical Sciences</i>, <i>7</i>(1), 2273. <a href="https://doi.org/10.46481/jnsps.2025.2273">https://doi.org/10.46481/jnsps.2025.2273</a></div>
+</div>
+				</div>
+				<div class="citation_formats">
+					<button class="citation_formats_button label" aria-controls="cslCitationFormats" aria-expanded="false" data-csl-dropdown="true">
+						More Citation Formats
+					</button>
+					<div id="cslCitationFormats" class="citation_formats_list" aria-hidden="true">
+						<ul class="citation_formats_styles">
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/acm-sig-proceedings?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/acm-sig-proceedings?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										ACM
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/acs-nano?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/acs-nano?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										ACS
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/apa?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/apa?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										APA
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/associacao-brasileira-de-normas-tecnicas?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/associacao-brasileira-de-normas-tecnicas?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										ABNT
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/chicago-author-date?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/chicago-author-date?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										Chicago
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/harvard-cite-them-right?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/harvard-cite-them-right?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										Harvard
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/ieee?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/ieee?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										IEEE
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/modern-language-association?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/modern-language-association?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										MLA
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/turabian-fullnote-bibliography?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/turabian-fullnote-bibliography?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										Turabian
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/vancouver?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/vancouver?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										Vancouver
+									</a>
+								</li>
+															<li>
+									<a
+											rel="nofollow"
+											aria-controls="citationOutput"
+											href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/ama?submissionId=2273&amp;publicationId=2220&amp;issueId=25"
+											data-load-citation
+											data-json-href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/get/ama?submissionId=2273&amp;publicationId=2220&amp;issueId=25&amp;return=json"
+									>
+										AMA
+									</a>
+								</li>
+													</ul>
+													<div class="label">
+								Download Citation
+							</div>
+							<ul class="citation_formats_styles">
+																	<li>
+										<a href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/download/ris?submissionId=2273&amp;publicationId=2220&amp;issueId=25">
+											<span class="fa fa-download"></span>
+											Endnote/Zotero/Mendeley (RIS)
+										</a>
+									</li>
+																	<li>
+										<a href="https://journal.nsps.org.ng/index.php/jnsps/citationstylelanguage/download/bibtex?submissionId=2273&amp;publicationId=2220&amp;issueId=25">
+											<span class="fa fa-download"></span>
+											BibTeX
+										</a>
+									</li>
+															</ul>
+											</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+
+	            <div class="item published">
+				    <div class="value">
+                        <a href="https://plu.mx/a/?doi="  data-orientation="vertical" class="plumx-summary" data-site="plum""></a>
+				    </div>
+                </div>
+
+		</div><!-- .entry_details -->
+	</div><!-- .row -->
+
+
+</article>
+
+	
+
+</div><!-- .page -->
+
+	</div><!-- pkp_structure_main -->
+
+									<div class="pkp_structure_sidebar left" role="complementary">
+				<div class="pkp_block block_custom" id="customblock-advertisements">
+	<h2 class="title">Advertisements / Announcements</h2>
+	<div class="content">
+		<div class="sidebar-container">
+<div id="featured" class="carousel slide" data-ride="carousel"><!-- Dots Navigation -->
+<ol class="carousel-indicators top-indicator">
+<li class="active" data-target="#featured" data-slide-to="0">&nbsp;</li>
+<li data-target="#featured" data-slide-to="1">&nbsp;</li>
+<li data-target="#featured" data-slide-to="2">&nbsp;</li>
+</ol>
+<!-- Carousel Inner -->
+<div class="carousel-inner"><!-- Slide 1 -->
+<div class="carousel-item active">
+<div class="card border-0 rounded-0 text-light overflow">
+<div class="position-relative"><!-- This empty link stretches over the whole .position-relative -->
+<div class="ratio_left-cover-1 image-wrapper"><img class="img-fluid w-100 carousel-image" src="https://nsps.org.ng/server_files.php?file=events/prizes/files/prize_call_20266863d361579177.95077774.jpg&amp;ver=1751372641" alt="Prize and Award of the Nigerian Society of Physical Sciences"></div>
+<div class="position-absolute p-2 p-lg-3 b-0 w-100 bg-shadow">
+<p class="h6 post-title text-white my-1">NSPS Best PhD Thesis Prize 2026: Call for Applications</p>
+<div class="news-meta"><span class="news-author">Deadline</span> <span class="news-date">Dec. 31, 2025</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="carousel-item">
+<div class="card border-0 rounded-0 text-light overflow">
+<div class="position-relative">
+<div class="ratio_left-cover-1 image-wrapper"><img class="img-fluid w-100 carousel-image" src="https://nsps.org.ng/server_files.php?file=events/sponsorships/files/prize_sponsorship_2026685f0011ae31c1.13806201.jpg&amp;ver=1751056401" alt="Prize and Award of the Nigerian Society of Physical Sciences"></div>
+<div class="position-absolute p-2 p-lg-3 b-0 w-100 bg-shadow">
+<p class="h6 post-title text-white my-1">NSPS Best PhD Thesis Prize 2026: Call for Sponsorship</p>
+<div class="news-meta"><span class="news-author">Deadline</span> <span class="news-date">Dec. 31, 2025</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="carousel-item">
+<div class="card border-0 rounded-0 text-light overflow">
+<div class="position-relative">
+<div class="ratio_left-cover-1 image-wrapper"><img class="img-fluid w-100 carousel-image" src="https://nsps.org.ng/img/2025-nsps-phd-thesis-prize-winners-1.jpg" alt="2025 PhD Thesis Prize Winners"></div>
+<div class="position-absolute p-2 p-lg-3 b-0 w-100 bg-shadow">
+<p class="h6 post-title text-white my-1">2025 PhD Thesis Prize Winners</p>
+<div class="news-meta"><span class="news-author">#EventCeremony</span> <span class="news-date">Feb. 4, 2025</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Carousel Navigation --> <a class="carousel-control-prev" role="button" href="#featured" data-slide="prev"> <span class="sr-only">Previous</span> </a> <a class="carousel-control-next" role="button" href="#featured" data-slide="next"> <span class="sr-only">Next</span> </a></div>
+<!-- Spacer -->
+<div style="height: 50px;">&nbsp;</div>
+</div>
+	</div>
+</div>
+<div class="pkp_block block_custom" id="customblock-2025-nsps-conference-announcement">
+	<h2 class="title">2025 NSPS Conference Announcement</h2>
+	<div class="content">
+		<p><video style="max-width: 640px;" autoplay="autoplay" muted="" controls="controls" width="100%" height="auto">
+    <source src="https://nsps.org.ng/videos/NSPS-FUOYE-ANNOUNCEMENT-2025.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video></p>
+	</div>
+</div>
+<div class="pkp_block block_custom" id="customblock-frequently-asked-questions">
+	<h2 class="title">Frequently Asked Questions</h2>
+	<div class="content">
+		<p>Here is the compiled list of <a href="https://journal.nsps.org.ng/index.php/jnsps/about/FAQ">Frequently Asked Questions.</a></p>
+	</div>
+</div>
+<div class="pkp_block block_make_submission">
+	<h2 class="pkp_screen_reader">
+		Make a Submission
+	</h2>
+
+	<div class="content">
+		<a class="block_make_submission_link" href="https://journal.nsps.org.ng/index.php/jnsps/about/submissions">
+			Make a Submission
+		</a>
+	</div>
+</div>
+<div class="pkp_block block_information">
+	<h2 class="title">Information</h2>
+	<div class="content">
+		<ul>
+							<li>
+					<a href="https://journal.nsps.org.ng/index.php/jnsps/information/readers">
+						For Readers
+					</a>
+				</li>
+										<li>
+					<a href="https://journal.nsps.org.ng/index.php/jnsps/information/authors">
+						For Authors
+					</a>
+				</li>
+										<li>
+					<a href="https://journal.nsps.org.ng/index.php/jnsps/information/librarians">
+						For Librarians
+					</a>
+				</li>
+					</ul>
+	</div>
+</div>
+<div class="pkp_block block_browse">
+	<h2 class="title">
+		Browse
+	</h2>
+
+	<nav class="content" role="navigation" aria-label="Browse">
+		<ul>
+							<li class="has_submenu">
+					Categories
+					<ul>
+													<li class="category_1">
+								<a href="https://journal.nsps.org.ng/index.php/jnsps/catalog/category/phy">
+									Physics &amp; Astronomy
+								</a>
+							</li>
+													<li class="category_2">
+								<a href="https://journal.nsps.org.ng/index.php/jnsps/catalog/category/chm">
+									Chemistry
+								</a>
+							</li>
+													<li class="category_3">
+								<a href="https://journal.nsps.org.ng/index.php/jnsps/catalog/category/esc">
+									Earth Sciences
+								</a>
+							</li>
+													<li class="category_4">
+								<a href="https://journal.nsps.org.ng/index.php/jnsps/catalog/category/mcs">
+									Mathematical, Computer &amp; Statistical Sciences
+								</a>
+							</li>
+													<li class="category_5">
+								<a href="https://journal.nsps.org.ng/index.php/jnsps/catalog/category/publishers_note">
+									Publisher&#039;s Note
+								</a>
+							</li>
+											</ul>
+				</li>
+					</ul>
+	</nav>
+</div><!-- .block_browse -->
+<div class="pkp_block block_web_feed">
+	<h2 class="title">Latest publications</h2>
+	<div class="content">
+		<ul>
+			<li>
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/gateway/plugin/WebFeedGatewayPlugin/atom">
+					<img src="https://journal.nsps.org.ng/lib/pkp/templates/images/atom.svg" alt="Atom logo">
+				</a>
+			</li>
+			<li>
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/gateway/plugin/WebFeedGatewayPlugin/rss2">
+					<img src="https://journal.nsps.org.ng/lib/pkp/templates/images/rss20_logo.svg" alt="RSS2 logo">
+				</a>
+			</li>
+			<li>
+				<a href="https://journal.nsps.org.ng/index.php/jnsps/gateway/plugin/WebFeedGatewayPlugin/rss">
+					<img src="https://journal.nsps.org.ng/lib/pkp/templates/images/rss10_logo.svg" alt="RSS1 logo">
+				</a>
+			</li>
+		</ul>
+	</div>
+</div>
+<div class="pkp_block block_custom" id="customblock-sjr">
+	<h2 class="title">SJR</h2>
+	<div class="content">
+		<div class="gallery">
+<figure>
+<p><a title="SCImago Journal &amp; Country Rank" href="https://www.scimagojr.com/journalsearch.php?q=21101044730&amp;tip=sid&amp;exact=no"><img src="https://www.scimagojr.com/journal_img.php?id=21101044730" alt="SCImago Journal &amp; Country Rank" border="0"></a></p>
+</figure>
+</div>
+	</div>
+</div>
+
+			</div><!-- pkp_sidebar.left -->
+			</div><!-- pkp_structure_content -->
+
+<div class="pkp_structure_footer_wrapper" role="contentinfo">
+	<a id="pkp_content_footer"></a>
+
+	<div class="pkp_structure_footer">
+
+					<div class="pkp_footer_content">
+				<p style="color: white;">Copyright © 2025, Journal of the Nigerian Society of Physical Sciences. Soft and Hard Copies Production by <a style="color: yellow;" href="https://flayoophl.com" target="_blank" rel="noopener">FLAYOO Publishing House Limited</a> on behalf of the <a style="color: yellow;" href="https://nsps.org.ng" target="_blank" rel="noopener">Nigerian Society of Physical Sciences</a>. Page designed by <a style="color: yellow;" href="https://gpws.com.ng">Graxynet Portal and Web Solution</a></p>
+<h1 style="color: white;"><a style="color: white;" href="https://tetfund.gov.ng/">TETFUND SUPPORTED PROJECT 2023</a></h1>
+<p style="color: white; font-weight: bold;">Follow us on social media for updates and opportunities<br><br><a href="https://web.facebook.com/NSPSciences/"><img src="https://journal.nsps.org.ng/images/fb-removebg-preview.png" alt="Facebook" width="25" height="25"></a>      <a href="https://twitter.com/NSPSciences"><img src="https://journal.nsps.org.ng/images/X.png" alt="Twitter" width="25" height="25"></a>       <a href="https://www.tiktok.com/@nspsciences"><img src="https://journal.nsps.org.ng/images/tiktok.png" alt="Tiktok" width="24" height="24"></a><a href="https://www.instagram.com/nspsciences/">       <img src="https://journal.nsps.org.ng/images/intagram.png" alt="Intagram" width="25" height="25"></a></p>
+			</div>
+		
+		<div class="pkp_brand_footer">
+			<a href="https://journal.nsps.org.ng/index.php/jnsps/about/aboutThisPublishingSystem">
+				<img alt="More information about the publishing system, Platform and Workflow by OJS/PKP." src="https://journal.nsps.org.ng/templates/images/ojs_brand.png">
+			</a>
+		</div>
+	</div>
+</div><!-- pkp_structure_footer_wrapper -->
+
+</div><!-- pkp_structure_page -->
+
+<script src="https://journal.nsps.org.ng/js/build/jquery/jquery.min.js?v=3.5.0.0" type="text/javascript"></script><script src="https://journal.nsps.org.ng/js/build/jquery-ui/jquery-ui.min.js?v=3.5.0.0" type="text/javascript"></script><script src="https://journal.nsps.org.ng/plugins/themes/default/js/lib/popper/popper.js?v=3.5.0.0" type="text/javascript"></script><script src="https://journal.nsps.org.ng/plugins/themes/default/js/lib/bootstrap/util.js?v=3.5.0.0" type="text/javascript"></script><script src="https://journal.nsps.org.ng/plugins/themes/default/js/lib/bootstrap/dropdown.js?v=3.5.0.0" type="text/javascript"></script><script src="https://journal.nsps.org.ng/plugins/themes/default/js/lib/swiper/swiper-bundle.min.js?v=3.5.0.0" type="text/javascript"></script><script type="text/javascript">var pkpDefaultThemeI18N = {"nextSlide":"Next slide","prevSlide":"Previous slide"}</script><script src="https://journal.nsps.org.ng/plugins/themes/default/js/main.js?v=3.5.0.0" type="text/javascript"></script><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js?v=3.5.0.0" type="text/javascript"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js?v=3.5.0.0" type="text/javascript"></script><script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js?v=3.5.0.0" type="text/javascript"></script><script src="//cdn.plu.mx/widget-summary.js?v=3.5.0.0" type="text/javascript"></script><script src="https://journal.nsps.org.ng/plugins/generic/citationStyleLanguage/js/articleCitation.js?v=3.5.0.0" type="text/javascript"></script>
+
+
+</body>
+</html>

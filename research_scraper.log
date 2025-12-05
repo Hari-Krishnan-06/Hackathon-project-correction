@@ -1,0 +1,347 @@
+2025-11-22 23:04:56,022 - research_scraper - INFO - Searching arXiv for: Heart Disease
+2025-11-22 23:04:56,023 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:04:56,582 - arxiv - INFO - Requesting page (first: True, try: 1): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:04:56,971 - arxiv - INFO - Requesting page (first: True, try: 2): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:04:57,501 - arxiv - INFO - Requesting page (first: True, try: 3): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:04:58,590 - research_scraper - ERROR - Error searching arXiv: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-22 23:04:58,590 - research_scraper - INFO - Searching DOAJ for: Heart Disease
+2025-11-22 23:05:01,532 - research_scraper - INFO - Found 3 papers on DOAJ
+2025-11-22 23:05:01,533 - research_scraper - INFO - Searching CORE for: Heart Disease
+2025-11-22 23:05:01,533 - research_scraper - ERROR - CORE API key not found. Please set CORE_API_KEY environment variable.
+2025-11-22 23:05:01,534 - research_scraper - INFO - Searching OpenAlex for: Heart Disease
+2025-11-22 23:05:02,828 - research_scraper - ERROR - Error searching OpenAlex: HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=Heart+Disease&filter=has_fulltext%3Atrue&per-page=3&sort=relevance_score%3Adesc (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-22 23:05:02,832 - research_scraper - INFO - Downloading PDF from http://link.springer.com/article/10.1186/s12937-017-0254-5
+2025-11-22 23:05:02,833 - research_scraper - INFO - Downloading PDF from https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003967&type=printable
+2025-11-22 23:05:02,833 - research_scraper - INFO - Downloading PDF from https://www.ahajournals.org/doi/10.1161/JAHA.120.017363
+2025-11-22 23:05:03,482 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-22 23:05:04,665 - research_scraper - INFO - PDF downloaded successfully: research_data\pdfs\doaj_00010d90762647c49b99bd6f03254c97.pdf
+2025-11-22 23:05:06,575 - research_scraper - INFO - PDF downloaded successfully: research_data\pdfs\doaj_00005675f2754182b0bdd8c774f5738c.pdf
+2025-11-22 23:05:07,682 - research_scraper - INFO - Processing 3 papers with Gemini
+2025-11-22 23:05:07,684 - research_scraper - ERROR - Gemini API key not found. Please set GEMINI_API_KEY environment variable.
+2025-11-22 23:05:07,693 - research_scraper - ERROR - Gemini API key not found. Please set GEMINI_API_KEY environment variable.
+2025-11-22 23:05:07,693 - research_scraper - WARNING - Failed to get summary for paper: Genetic associations of adult height with risk of cardioembolic and other subtypes of ischemic stroke: A mendelian randomization study in multiple ancestries.
+2025-11-22 23:05:07,694 - research_scraper - ERROR - Gemini API key not found. Please set GEMINI_API_KEY environment variable.
+2025-11-22 23:05:07,694 - research_scraper - WARNING - Failed to get summary for paper: The effect of replacing saturated fat with mostly n-6 polyunsaturated fat on coronary heart disease: a meta-analysis of randomised controlled trials
+2025-11-22 23:05:07,695 - research_scraper - ERROR - Gemini API key missing.
+2025-11-22 23:19:13,380 - research_scraper - INFO - Searching arXiv for: Heart Disease
+2025-11-22 23:19:13,380 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:19:13,884 - arxiv - INFO - Requesting page (first: True, try: 1): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:19:14,264 - arxiv - INFO - Requesting page (first: True, try: 2): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:19:14,693 - arxiv - INFO - Requesting page (first: True, try: 3): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:19:15,052 - research_scraper - ERROR - Error searching arXiv: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-22 23:19:15,053 - research_scraper - INFO - Searching DOAJ for: Heart Disease
+2025-11-22 23:19:15,921 - research_scraper - INFO - Found 3 papers on DOAJ
+2025-11-22 23:19:15,922 - research_scraper - INFO - Searching CORE for: Heart Disease
+2025-11-22 23:19:15,923 - research_scraper - ERROR - CORE API key not found. Please set CORE_API_KEY environment variable.
+2025-11-22 23:19:15,923 - research_scraper - INFO - Searching OpenAlex for: Heart Disease
+2025-11-22 23:19:17,484 - research_scraper - ERROR - Error searching OpenAlex: HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=Heart+Disease&filter=has_fulltext%3Atrue&per-page=3&sort=relevance_score%3Adesc (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-22 23:19:17,486 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_00005675f2754182b0bdd8c774f5738c.pdf
+2025-11-22 23:19:17,487 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_00010d90762647c49b99bd6f03254c97.pdf
+2025-11-22 23:19:17,487 - research_scraper - INFO - Downloading PDF from https://www.ahajournals.org/doi/10.1161/JAHA.120.017363
+2025-11-22 23:19:19,087 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-22 23:19:19,089 - research_scraper - INFO - Processing 3 papers with Gemini
+2025-11-22 23:19:19,090 - research_scraper - ERROR - Gemini API key not found. Please set GEMINI_API_KEY environment variable.
+2025-11-22 23:19:19,090 - research_scraper - WARNING - Failed to get summary for paper: The effect of replacing saturated fat with mostly n-6 polyunsaturated fat on coronary heart disease: a meta-analysis of randomised controlled trials
+2025-11-22 23:19:19,091 - research_scraper - ERROR - Gemini API key not found. Please set GEMINI_API_KEY environment variable.
+2025-11-22 23:19:19,091 - research_scraper - WARNING - Failed to get summary for paper: Genetic associations of adult height with risk of cardioembolic and other subtypes of ischemic stroke: A mendelian randomization study in multiple ancestries.
+2025-11-22 23:19:19,092 - research_scraper - ERROR - Gemini API key not found. Please set GEMINI_API_KEY environment variable.
+2025-11-22 23:19:19,099 - research_scraper - ERROR - Gemini API key missing.
+2025-11-22 23:22:38,394 - research_scraper - INFO - Searching arXiv for: Heart Disease
+2025-11-22 23:22:38,394 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:22:39,246 - arxiv - INFO - Requesting page (first: True, try: 1): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:22:39,710 - arxiv - INFO - Requesting page (first: True, try: 2): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:22:40,053 - arxiv - INFO - Requesting page (first: True, try: 3): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:22:40,539 - research_scraper - ERROR - Error searching arXiv: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-22 23:22:40,540 - research_scraper - INFO - Searching DOAJ for: Heart Disease
+2025-11-22 23:22:41,336 - research_scraper - INFO - Found 3 papers on DOAJ
+2025-11-22 23:22:41,339 - research_scraper - INFO - Searching CORE for: Heart Disease
+2025-11-22 23:22:41,339 - research_scraper - ERROR - CORE API key not found. Please set CORE_API_KEY environment variable.
+2025-11-22 23:22:41,340 - research_scraper - INFO - Searching OpenAlex for: Heart Disease
+2025-11-22 23:22:42,120 - research_scraper - ERROR - Error searching OpenAlex: HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=Heart+Disease&filter=has_fulltext%3Atrue&per-page=3&sort=relevance_score%3Adesc (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-22 23:22:42,124 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_00005675f2754182b0bdd8c774f5738c.pdf
+2025-11-22 23:22:42,125 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_00010d90762647c49b99bd6f03254c97.pdf
+2025-11-22 23:22:42,154 - research_scraper - INFO - Downloading PDF from https://www.ahajournals.org/doi/10.1161/JAHA.120.017363
+2025-11-22 23:22:42,646 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-22 23:22:42,651 - research_scraper - INFO - Processing 3 papers with Gemini
+2025-11-22 23:22:42,654 - research_scraper - ERROR - Gemini API key not found. Please set GEMINI_API_KEY environment variable.
+2025-11-22 23:22:42,655 - research_scraper - WARNING - Failed to get summary for paper: The effect of replacing saturated fat with mostly n-6 polyunsaturated fat on coronary heart disease: a meta-analysis of randomised controlled trials
+2025-11-22 23:22:42,657 - research_scraper - ERROR - Gemini API key not found. Please set GEMINI_API_KEY environment variable.
+2025-11-22 23:22:42,657 - research_scraper - WARNING - Failed to get summary for paper: Genetic associations of adult height with risk of cardioembolic and other subtypes of ischemic stroke: A mendelian randomization study in multiple ancestries.
+2025-11-22 23:22:42,659 - research_scraper - ERROR - Gemini API key not found. Please set GEMINI_API_KEY environment variable.
+2025-11-22 23:22:42,666 - research_scraper - ERROR - Gemini API key missing.
+2025-11-22 23:49:02,221 - research_scraper - INFO - Searching arXiv for: Heart Disease
+2025-11-22 23:49:02,222 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:49:03,110 - arxiv - INFO - Requesting page (first: True, try: 1): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:49:03,705 - arxiv - INFO - Requesting page (first: True, try: 2): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:49:04,618 - arxiv - INFO - Requesting page (first: True, try: 3): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-22 23:49:05,210 - research_scraper - ERROR - Error searching arXiv: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-22 23:49:05,211 - research_scraper - INFO - Searching DOAJ for: Heart Disease
+2025-11-22 23:49:06,086 - research_scraper - INFO - Found 3 papers on DOAJ
+2025-11-22 23:49:06,088 - research_scraper - INFO - Searching CORE for: Heart Disease
+2025-11-22 23:49:06,088 - research_scraper - ERROR - CORE API key not found. Please set CORE_API_KEY environment variable.
+2025-11-22 23:49:06,089 - research_scraper - INFO - Searching OpenAlex for: Heart Disease
+2025-11-22 23:49:07,729 - research_scraper - ERROR - Error searching OpenAlex: HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=Heart+Disease&filter=has_fulltext%3Atrue&per-page=3&sort=relevance_score%3Adesc (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-22 23:49:07,735 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_00005675f2754182b0bdd8c774f5738c.pdf
+2025-11-22 23:49:07,791 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_00010d90762647c49b99bd6f03254c97.pdf
+2025-11-22 23:49:07,835 - research_scraper - INFO - Downloading PDF from https://www.ahajournals.org/doi/10.1161/JAHA.120.017363
+2025-11-22 23:49:09,384 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-22 23:49:09,389 - research_scraper - INFO - Processing 3 papers with Gemini
+2025-11-22 23:49:11,025 - research_scraper - ERROR - Error from Gemini API: 404 - {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-22 23:49:11,028 - research_scraper - WARNING - Failed to get summary for paper: The effect of replacing saturated fat with mostly n-6 polyunsaturated fat on coronary heart disease: a meta-analysis of randomised controlled trials
+2025-11-22 23:49:12,665 - research_scraper - ERROR - Error from Gemini API: 404 - {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-22 23:49:12,669 - research_scraper - WARNING - Failed to get summary for paper: Genetic associations of adult height with risk of cardioembolic and other subtypes of ischemic stroke: A mendelian randomization study in multiple ancestries.
+2025-11-22 23:49:14,138 - research_scraper - ERROR - Error from Gemini API: 404 - {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-23 00:14:34,608 - research_scraper - INFO - Searching arXiv for: Heart Disease
+2025-11-23 00:14:34,609 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-23 00:14:36,012 - arxiv - INFO - Requesting page (first: True, try: 1): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-23 00:14:37,969 - arxiv - INFO - Requesting page (first: True, try: 2): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-23 00:14:39,144 - arxiv - INFO - Requesting page (first: True, try: 3): https://export.arxiv.org/api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-23 00:14:39,930 - research_scraper - ERROR - Error searching arXiv: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=Heart+Disease&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-23 00:14:39,931 - research_scraper - INFO - Searching DOAJ for: Heart Disease
+2025-11-23 00:14:42,148 - research_scraper - INFO - Found 3 papers on DOAJ
+2025-11-23 00:14:42,151 - research_scraper - INFO - Searching CORE for: Heart Disease
+2025-11-23 00:14:42,151 - research_scraper - ERROR - CORE API key not found. Please set CORE_API_KEY environment variable.
+2025-11-23 00:14:42,152 - research_scraper - INFO - Searching OpenAlex for: Heart Disease
+2025-11-23 00:14:43,811 - research_scraper - ERROR - Error searching OpenAlex: HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=Heart+Disease&filter=has_fulltext%3Atrue&per-page=3&sort=relevance_score%3Adesc (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)')))
+2025-11-23 00:14:43,814 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_00005675f2754182b0bdd8c774f5738c.pdf
+2025-11-23 00:14:43,814 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_00010d90762647c49b99bd6f03254c97.pdf
+2025-11-23 00:14:43,815 - research_scraper - INFO - Downloading PDF from https://www.ahajournals.org/doi/10.1161/JAHA.120.017363
+2025-11-23 00:14:46,878 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-23 00:14:46,881 - research_scraper - INFO - Processing 3 papers with Gemini
+2025-11-23 00:14:53,181 - research_scraper - INFO - Successfully processed paper: The effect of replacing saturated fat with mostly n-6 polyunsaturated fat on coronary heart disease: a meta-analysis of randomised controlled trials
+2025-11-23 00:14:56,401 - research_scraper - INFO - Paper not relevant to AI/ML/Data Science: Genetic associations of adult height with risk of cardioembolic and other subtypes of ischemic stroke: A mendelian randomization study in multiple ancestries.
+2025-11-30 14:10:04,516 - research_scraper - INFO - Searching arXiv for: lung cancer
+2025-11-30 14:10:04,537 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=lung+cancer&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-30 14:10:06,788 - arxiv - INFO - Got first page: 100 of 11584 total results
+2025-11-30 14:10:06,789 - research_scraper - INFO - Found 3 papers on arXiv
+2025-11-30 14:10:06,791 - research_scraper - INFO - Searching DOAJ for: lung cancer
+2025-11-30 14:10:07,853 - research_scraper - INFO - Found 3 papers on DOAJ
+2025-11-30 14:10:07,855 - research_scraper - INFO - Searching CORE for: lung cancer
+2025-11-30 14:10:07,856 - research_scraper - ERROR - CORE API key not found. Please set CORE_API_KEY environment variable.
+2025-11-30 14:10:07,856 - research_scraper - INFO - Searching OpenAlex for: lung cancer
+2025-11-30 14:10:11,056 - research_scraper - INFO - Found 3 papers on OpenAlex
+2025-11-30 14:10:11,067 - research_scraper - INFO - Downloading PDF from https://arxiv.org/pdf/2402.09476v1
+2025-11-30 14:10:11,068 - research_scraper - INFO - Downloading PDF from https://arxiv.org/pdf/2206.01088v2
+2025-11-30 14:10:11,070 - research_scraper - INFO - Downloading PDF from https://arxiv.org/pdf/1906.01054v1
+2025-11-30 14:10:11,072 - research_scraper - INFO - Downloading PDF from https://www.frontiersin.org/articles/10.3389/fonc.2021.629846/full
+2025-11-30 14:10:11,081 - research_scraper - INFO - Downloading PDF from https://www.por-journal.com/articles/10.3389/pore.2024.1611929/full
+2025-11-30 14:10:13,533 - research_scraper - INFO - PDF downloaded successfully: research_data\pdfs\arxiv_1906.01054v1.pdf
+2025-11-30 14:10:14,059 - research_scraper - INFO - PDF downloaded successfully: research_data\pdfs\doaj_0000a2ff9a6a45f0aa25a348c9a74e78.pdf
+2025-11-30 14:10:14,203 - research_scraper - INFO - PDF downloaded successfully: research_data\pdfs\doaj_000104a158e04d62bd3d7688536bba7f.pdf
+2025-11-30 14:10:14,634 - research_scraper - INFO - PDF downloaded successfully: research_data\pdfs\arxiv_2402.09476v1.pdf
+2025-11-30 14:10:14,689 - research_scraper - INFO - Downloading PDF from https://journal.nsps.org.ng/index.php/jnsps/article/view/2273
+2025-11-30 14:10:15,310 - research_scraper - INFO - Downloading PDF from https://www.nejm.org/doi/pdf/10.1056/NEJMoa050753?articleTools=true
+2025-11-30 14:10:15,463 - research_scraper - INFO - Downloading PDF from https://www.nejm.org/doi/pdf/10.1056/NEJMoa1507643?articleTools=true
+2025-11-30 14:10:15,797 - research_scraper - INFO - Downloading PDF from http://www.jto.org/article/S1556086415000179/pdf
+2025-11-30 14:10:17,823 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-30 14:10:17,824 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-30 14:10:18,320 - research_scraper - INFO - PDF downloaded successfully: research_data\pdfs\arxiv_2206.01088v2.pdf
+2025-11-30 14:10:18,817 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-30 14:10:25,227 - research_scraper - INFO - PDF downloaded successfully: research_data\pdfs\doaj_000122f776cb4f27b0f575971a4bed38.pdf
+2025-11-30 14:10:26,299 - research_scraper - INFO - Processing 9 papers with Gemini
+2025-11-30 14:10:28,074 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:10:28,077 - research_scraper - WARNING - Failed to get summary for paper: Deep 3D Convolutional Neural Network for Automated Lung Cancer Diagnosis
+2025-11-30 14:10:30,256 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:10:30,259 - research_scraper - WARNING - Failed to get summary for paper: Molecular Chaperone GRP94/GP96 in Cancers: Oncogenesis and Therapeutic Target
+2025-11-30 14:10:31,240 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:10:31,243 - research_scraper - WARNING - Failed to get summary for paper: Anti-ceramide antibody and sphingosine-1-phosphate as potential biomarkers of unresectable non-small cell lung cancer
+2025-11-30 14:10:32,179 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:10:32,181 - research_scraper - WARNING - Failed to get summary for paper: AI-Enabled Lung Cancer Prognosis
+2025-11-30 14:10:33,000 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:10:33,003 - research_scraper - WARNING - Failed to get summary for paper: Nivolumab versus Docetaxel in Advanced Nonsquamous Non–Small-Cell Lung Cancer
+2025-11-30 14:10:33,805 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:10:33,807 - research_scraper - WARNING - Failed to get summary for paper: Erlotinib in Previously Treated Non–Small-Cell Lung Cancer
+2025-11-30 14:10:34,661 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:10:34,663 - research_scraper - WARNING - Failed to get summary for paper: The IASLC Lung Cancer Staging Project: Proposals for Revision of the TNM Stage Groupings in the Forthcoming (Eighth) Edition of the TNM Classification for Lung Cancer
+2025-11-30 14:10:35,550 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:10:35,552 - research_scraper - WARNING - Failed to get summary for paper: Machine Learning-based Lung and Colon Cancer Detection using Deep Feature Extraction and Ensemble Learning
+2025-11-30 14:10:36,491 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:10:36,493 - research_scraper - WARNING - Failed to get summary for paper: A feature selection and scoring scheme for dimensionality reduction in a machine learning task
+2025-11-30 14:22:05,996 - research_scraper - INFO - Searching arXiv for: lung cancer
+2025-11-30 14:22:05,997 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=lung+cancer&id_list=&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-11-30 14:22:07,080 - arxiv - INFO - Got first page: 100 of 11584 total results
+2025-11-30 14:22:07,081 - research_scraper - INFO - Found 3 papers on arXiv
+2025-11-30 14:22:07,083 - research_scraper - INFO - Searching DOAJ for: lung cancer
+2025-11-30 14:22:08,109 - research_scraper - INFO - Found 3 papers on DOAJ
+2025-11-30 14:22:08,111 - research_scraper - INFO - Searching CORE for: lung cancer
+2025-11-30 14:22:08,112 - research_scraper - ERROR - CORE API key not found. Please set CORE_API_KEY environment variable.
+2025-11-30 14:22:08,112 - research_scraper - INFO - Searching OpenAlex for: lung cancer
+2025-11-30 14:22:09,901 - research_scraper - INFO - Found 3 papers on OpenAlex
+2025-11-30 14:22:09,905 - research_scraper - INFO - PDF already exists: research_data\pdfs\arxiv_2402.09476v1.pdf
+2025-11-30 14:22:09,905 - research_scraper - INFO - PDF already exists: research_data\pdfs\arxiv_2206.01088v2.pdf
+2025-11-30 14:22:09,907 - research_scraper - INFO - PDF already exists: research_data\pdfs\arxiv_1906.01054v1.pdf
+2025-11-30 14:22:09,907 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_0000a2ff9a6a45f0aa25a348c9a74e78.pdf
+2025-11-30 14:22:09,946 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_000104a158e04d62bd3d7688536bba7f.pdf
+2025-11-30 14:22:10,344 - research_scraper - INFO - Downloading PDF from https://www.nejm.org/doi/pdf/10.1056/NEJMoa050753?articleTools=true
+2025-11-30 14:22:10,393 - research_scraper - INFO - PDF already exists: research_data\pdfs\doaj_000122f776cb4f27b0f575971a4bed38.pdf
+2025-11-30 14:22:10,420 - research_scraper - INFO - Downloading PDF from https://www.nejm.org/doi/pdf/10.1056/NEJMoa1507643?articleTools=true
+2025-11-30 14:22:10,442 - research_scraper - INFO - Downloading PDF from http://www.jto.org/article/S1556086415000179/pdf
+2025-11-30 14:22:11,308 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-30 14:22:11,394 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-30 14:22:11,703 - research_scraper - ERROR - Failed to download PDF. Status code: 403
+2025-11-30 14:22:11,710 - research_scraper - INFO - Processing 9 papers with Gemini
+2025-11-30 14:22:12,502 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:22:12,506 - research_scraper - WARNING - Failed to get summary for paper: Deep 3D Convolutional Neural Network for Automated Lung Cancer Diagnosis
+2025-11-30 14:22:13,558 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:22:13,564 - research_scraper - WARNING - Failed to get summary for paper: Molecular Chaperone GRP94/GP96 in Cancers: Oncogenesis and Therapeutic Target
+2025-11-30 14:22:14,582 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:22:14,586 - research_scraper - WARNING - Failed to get summary for paper: AI-Enabled Lung Cancer Prognosis
+2025-11-30 14:22:15,401 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:22:15,407 - research_scraper - WARNING - Failed to get summary for paper: Machine Learning-based Lung and Colon Cancer Detection using Deep Feature Extraction and Ensemble Learning
+2025-11-30 14:22:16,423 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:22:16,427 - research_scraper - WARNING - Failed to get summary for paper: A feature selection and scoring scheme for dimensionality reduction in a machine learning task
+2025-11-30 14:22:17,229 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:22:17,232 - research_scraper - WARNING - Failed to get summary for paper: Anti-ceramide antibody and sphingosine-1-phosphate as potential biomarkers of unresectable non-small cell lung cancer
+2025-11-30 14:22:17,981 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:22:17,984 - research_scraper - WARNING - Failed to get summary for paper: Erlotinib in Previously Treated Non–Small-Cell Lung Cancer
+2025-11-30 14:22:18,984 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:22:18,988 - research_scraper - WARNING - Failed to get summary for paper: Nivolumab versus Docetaxel in Advanced Nonsquamous Non–Small-Cell Lung Cancer
+2025-11-30 14:22:20,009 - research_scraper - ERROR - Error from Gemini API: 403 - {
+  "error": {
+    "code": 403,
+    "message": "Your API key was reported as leaked. Please use another API key.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+2025-11-30 14:22:20,013 - research_scraper - WARNING - Failed to get summary for paper: The IASLC Lung Cancer Staging Project: Proposals for Revision of the TNM Stage Groupings in the Forthcoming (Eighth) Edition of the TNM Classification for Lung Cancer

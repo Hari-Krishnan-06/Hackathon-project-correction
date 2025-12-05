@@ -1,0 +1,31 @@
+======================================================================
+Life-Sciences Column Selection Report — Combined Clinical Mode
+Dataset: C:\Users\Harikrishnan.balasub\Desktop\Again\Final_Master_Agent---Hackathon-Team-B-main\ui_run\downloads\survey lung cancer.csv
+Detected domain: cardiology — Cardiac biomarkers and vital signs influencing ischemic disease and functional capacity.
+Rows: 309   Columns (raw): 16
+
+Selection Table:
+
+| Column                | Status            | Biological Reason                                                                                   |
+|-----------------------|-------------------|-----------------------------------------------------------------------------------------------------|
+| SMOKING               | Selected (TARGET) | This is the main outcome variable for clinical interpretation.                                      |
+| COUGHING              | Selected          | COUGHING relates to heart function or ischemic response influencing clinical outcomes.              |
+| GENDER                | Selected          | GENDER relates to heart function or ischemic response influencing clinical outcomes.                |
+| AGE                   | Selected          | AGE indicates cardiovascular stress or perfusion, shaping cardiac risk.                             |
+| SHORTNESS OF BREATH   | Selected          | SHORTNESS OF BREATH relates to heart function or ischemic response influencing clinical outcomes.   |
+| CHRONIC DISEASE       | Selected          | CHRONIC DISEASE relates to heart function or ischemic response influencing clinical outcomes.       |
+| FATIGUE               | Selected          | FATIGUE  relates to heart function or ischemic response influencing clinical outcomes.              |
+| SWALLOWING DIFFICULTY | Selected          | SWALLOWING DIFFICULTY relates to heart function or ischemic response influencing clinical outcomes. |
+| CHEST PAIN            | Selected          | CHEST PAIN relates to heart function or ischemic response influencing clinical outcomes.            |
+| YELLOW_FINGERS        | Selected          | YELLOW_FINGERS relates to heart function or ischemic response influencing clinical outcomes.        |
+| ANXIETY               | Rejected          | ANXIETY is lightly tied to cardiovascular physiology compared to retained markers.                  |
+| PEER_PRESSURE         | Rejected          | PEER_PRESSURE is lightly tied to cardiovascular physiology compared to retained markers.            |
+| ALLERGY               | Rejected          | ALLERGY  is lightly tied to cardiovascular physiology compared to retained markers.                 |
+| WHEEZING              | Rejected          | WHEEZING is lightly tied to cardiovascular physiology compared to retained markers.                 |
+| ALCOHOL CONSUMING     | Rejected          | ALCOHOL CONSUMING is lightly tied to cardiovascular physiology compared to retained markers.        |
+| LUNG_CANCER           | Rejected          | LUNG_CANCER is lightly tied to cardiovascular physiology compared to retained markers.              |
+
+Notes:
+- Report is clinician-friendly (biology-based reasoning only).
+- Numeric stats stored separately in metadata.json.
+======================================================================

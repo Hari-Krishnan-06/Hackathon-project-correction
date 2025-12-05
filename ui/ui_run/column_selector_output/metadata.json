@@ -1,0 +1,75 @@
+{
+  "__target__": "SMOKING",
+  "SMOKING": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 2.0,
+    "mean": 1.5631067961165048,
+    "missing": 0
+  },
+  "COUGHING": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 2.0,
+    "mean": 1.5792880258899675,
+    "missing": 0
+  },
+  "GENDER": {
+    "type": "categorical",
+    "unique": 2,
+    "top_values": [
+      "M",
+      "F"
+    ],
+    "missing": 0
+  },
+  "AGE": {
+    "type": "numeric",
+    "min": 21.0,
+    "max": 87.0,
+    "mean": 62.67313915857605,
+    "missing": 0
+  },
+  "SHORTNESS OF BREATH": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 2.0,
+    "mean": 1.6407766990291262,
+    "missing": 0
+  },
+  "CHRONIC DISEASE": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 2.0,
+    "mean": 1.5048543689320388,
+    "missing": 0
+  },
+  "FATIGUE ": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 2.0,
+    "mean": 1.6731391585760518,
+    "missing": 0
+  },
+  "SWALLOWING DIFFICULTY": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 2.0,
+    "mean": 1.4692556634304208,
+    "missing": 0
+  },
+  "CHEST PAIN": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 2.0,
+    "mean": 1.5566343042071198,
+    "missing": 0
+  },
+  "YELLOW_FINGERS": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 2.0,
+    "mean": 1.5695792880258899,
+    "missing": 0
+  }
+}
